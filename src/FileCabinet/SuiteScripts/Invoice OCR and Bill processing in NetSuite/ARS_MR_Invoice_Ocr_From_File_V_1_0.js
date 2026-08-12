@@ -7,7 +7,7 @@
  * 
  * Author - Jivesh Sehgal
  * Date - July 22 2026
- * Version - V_1_0
+ * Version - V_1_1
  * ─────────────────────────────────────────────────────────────────────────────
  */
 define(['N/runtime', 'N/search', 'N/file', 'N/documentCapture', 'N/llm', 'N/record', 'N/email', 'N/log'], function(runtime, search, file, documentCapture, llm, record, email, log) {
